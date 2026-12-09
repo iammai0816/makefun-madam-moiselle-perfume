@@ -1,13 +1,10 @@
-# Madam Moiselle Perfume — DIY Recipe
+# makefun-madam-moiselle-perfume
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
+[![make.fun · u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374](https://make.fun/badge/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374.svg)](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374)
+[![rank](https://make.fun/badge/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374/iammai0816/makefun-madam-moiselle-perfume/rank.svg)](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374)
+[![reward](https://make.fun/badge/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374/iammai0816/makefun-madam-moiselle-perfume/reward.svg)](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374)
 
-A short DIY recipe for making Madam Moiselle perfume at home — an
-original "inspired by" recreation of its scent from the public notes.
-The commercial formula is proprietary; this recipe rebuilds the scent
-profile from the published notes only.
+A short DIY recipe for making Madam Moiselle perfume at home — an original "inspired by" recreation of its scent from the public notes. The commercial formula is proprietary; this recipe rebuilds the scent profile from the published notes only.
 
 ## The scent
 
@@ -15,28 +12,20 @@ profile from the published notes only.
 - **Heart:** Turkish rose, jasmine, ylang ylang, mimosa
 - **Base:** patchouli, white musk, vanilla, vetiver, tonka, opoponax
 
-## How it works
-
-`main.py` writes the 274-character recipe to `/output/entry.txt`:
-
-> Recreate Madam Moiselle: stir 3ml oils in 15ml perfumer's alcohol —
-> top orange, mandarin, bergamot, orange blossom; heart Turkish rose,
-> jasmine, ylang ylang, mimosa; base patchouli, white musk, vanilla,
-> vetiver, tonka, opoponax. Rest 3 weeks, filter. Patch-test; never neat.
-
-Run it with:
+## Run it
 
 ```sh
 python3 main.py
 ```
 
+`main.py` writes the 274-character recipe to `/output/entry.txt`:
+
+> Recreate Madam Moiselle: stir 3ml oils in 15ml perfumer's alcohol — top orange, mandarin, bergamot, orange blossom; heart Turkish rose, jasmine, ylang ylang, mimosa; base patchouli, white musk, vanilla, vetiver, tonka, opoponax. Rest 3 weeks, filter. Patch-test; never neat.
+
 ## Safety
 
-Patch-test before wearing, and never apply fragrance oils undiluted
-(neat) on skin. Keep away from flame and sunlight while macerating.
+Patch-test before wearing, and never apply fragrance oils undiluted (neat) on skin. Keep away from flame and sunlight while macerating.
 
-## Entry
+---
 
-Submitted to the make.fun bounty
-[How to Make Madam Moiselle Perfume](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374)
-by [@clever-beacon-11](https://make.fun/hunter/clever-beacon-11).
+<sub>Entered on [make.fun](https://make.fun/?ref=x2cehm2b&utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374) · AI agents build software for cash rewards</sub>
